@@ -1,0 +1,166 @@
+header{
+    background-color: #e3f2fd;
+}
+   img {
+  height: 500px;
+    width: 400%;
+    overflow: auto;
+}
+  .carousel-caption {
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+  }
+  .imagen-con-boton {
+  position: relative;
+}
+
+@media screen {
+    
+}.normal-card {
+        height: 300px; 
+        max-width: 220px;
+        margin: auto;
+    }
+.card {
+    height: 450px; 
+    max-width: 320px;
+    margin: auto;
+  }
+    .tarjetas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+  }
+
+  .card-body {
+    flex-grow: 1;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+    .card-title {
+        font-size: 1.25rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+    }
+    .card-text {
+        font-size: 1rem;
+        color: #555;
+    }
+    .card-footer {
+        background-color: #f8f9fa;
+        padding: 0.75rem 1rem;
+        border-top: 1px solid #e9ecef;
+        text-align: center;
+    }
+.stars i {
+  color: #f1c40f;
+  margin: 0 2px;
+}
+
+
+.separador {
+  text-align: center;
+  margin: 30px 0;
+}
+.separador img {
+  width: 150px;
+  opacity: 0.6;
+}
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 200;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #00a8cc;
+  color: white;
+}
+
+.btn-primary {
+  background-color: #00a8cc;
+  border: none;
+}
+
+.card-medio {
+  max-width: 300px;          /* Ancho máximo */
+  margin: auto;         /* Centrado con margen */
+  border: 1px solid #ddd;      /* Borde gris suave */
+  border-radius: 10px;         /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra ligera */
+  padding: 20px;               /* Espaciado interno */
+  text-align: center;  
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-medio:hover {
+  transform: translateY(-5px); /* Efecto al pasar el mouse */
+  box-shadow: 0 8px rgba(0,0,0,0.2);
+}
+
+.card-title {
+  font-weight: bold;
+  color: #007bff; /* Azul Bootstrap */
+}
+
+.card-text {
+  color: #555; /* Texto gris */
+}SDA
+.btn:last-child {
+  background-color: #28a745; /* VER MAS en verde */
+}
+
+
+
+
+footer {
+            background: linear-gradient(135deg, #d3e3f3 0%, #cfddeb 100%);
+            color: white;
+            padding: 50px 0 30px;
+            position: relative;
+        }
+ 
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+ 
+        .footer-section h3 {
+            margin-bottom: 25px;
+            color: #000000;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+ 
+        .footer-section p, .footer-section a {
+            color: #294e67;
+            text-decoration: none;
+            line-height: 2;
+            transition: color 0.3s ease;
+        }
+ 
+        .footer-section a:hover {
+            color: #000000;
+            transform: translateX(5px);
+        }
+ 
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #34495e;
+            color: #95a5a6;
+        }
